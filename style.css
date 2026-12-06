@@ -90,13 +90,16 @@ li {
   font-size: 1.125rem;
   font-family: 'Faune', sans-serif;
   font-weight: bold;
-  color: white;
-  background-color: var(--rouge-bordeau);
-  border: solid 2px var(--peau-de-blanc);
+  color: var(--rouge-bordeau);
+  background-color: var(--peau-de-blanc);
+  border: solid 2px var(--rouge-bordeau);
   padding: 0.5rem 2rem;
   text-decoration: none;
 
   &:hover {
+    color: var(--peau-de-blanc);
+    background-color: var(--rouge-bordeau);
+    border: solid 2px var(--peau-de-blanc);
     cursor: pointer;
   }
 }
@@ -108,6 +111,12 @@ li {
     color: var(--rouge-bordeau);
     background-color: var(--bleu-glacon);
     border: solid 2px var(--rouge-bordeau);
+
+    &:hover {
+      color: var(--bleu-glacon);
+      background-color: var(--rouge-bordeau);
+      border: solid 2px var(--bleu-glacon);
+    }
   }
 }
 
@@ -123,6 +132,12 @@ li {
     color: var(--rouge-bordeau);
     background-color: var(--bleu-glacon);
     border: solid 2px var(--rouge-bordeau);
+
+    &:hover {
+      color: var(--bleu-glacon);
+      background-color: var(--rouge-bordeau);
+      border: solid 2px var(--bleu-glacon);
+    }
   }
 }
 
@@ -138,6 +153,12 @@ li {
     color: var(--rouge-bordeau);
     background-color: var(--peau-de-blanc);
     border: solid 2px var(--rouge-bordeau);
+
+    &:hover {
+      color: var(--peau-de-blanc);
+      background-color: var(--rouge-bordeau);
+      border: solid 2px var(--peau-de-blanc);
+    }
   }
 }
 

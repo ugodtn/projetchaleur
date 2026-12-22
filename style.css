@@ -244,6 +244,22 @@ li {
   margin-bottom: 4rem;
 }
 
+.mw-640 {
+  max-width: 640px;
+}
+
+.mw-800 {
+  max-width: 800px;
+}
+
+.mw-960 {
+  max-width: 960px;
+}
+
+.mw-1120 {
+  max-width: 1120px;
+}
+
 body {
   background-color: white;
   margin: 0 auto;

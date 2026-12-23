@@ -260,6 +260,11 @@ li {
   max-width: 1120px;
 }
 
+.center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
 body {
   background-color: white;
   margin: 0 auto;
